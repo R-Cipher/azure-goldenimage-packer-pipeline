@@ -8,6 +8,8 @@
 
 **Author:** Romy Francis ([@R-Cipher](https://github.com/R-Cipher))
 
+**Walkthrough:** [Watch me walkthrough this lab](https://www.loom.com/share/2c93d68082a547318f2fa0c7ad3eb108)
+
 An Azure image-engineering pipeline that uses Terraform to provision a Shared Image Gallery and a scoped Packer service principal, then uses HashiCorp Packer to build a RHEL 10 Gen2 image with CIS Level 1-inspired hardening. GitHub Actions validates and builds the image on a schedule or by manual dispatch, publishes it to Azure Compute Gallery, and uploads the Packer manifest as an artifact.
 
 ## At a Glance
