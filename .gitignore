@@ -1,0 +1,11 @@
+*.pkrvars.hcl
+packer_cache/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+packer.log
+learningnotes.md
+manifest.json
+packer/manifest.json
